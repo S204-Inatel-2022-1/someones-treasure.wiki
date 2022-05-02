@@ -1,5 +1,5 @@
-## Introdução
+## Introduction
 
-Bem-vindo(a) a Wiki do projeto **Someone's Treasure**!
+Welcome to **Someone's Treasure** project Wiki!
 
-Mais em breve...
+More will be added soon...
