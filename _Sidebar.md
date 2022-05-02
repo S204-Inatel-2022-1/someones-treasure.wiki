@@ -1,5 +1,7 @@
 ### [Home](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki)
 
-### Player Character
+### Use Cases
 
 - [Player Movement](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki/Player-Movement)
+
+### COMING SOON
