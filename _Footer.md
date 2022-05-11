@@ -1,16 +1,16 @@
 # Someone's Treasure
 
-## A Brief Introduction...
+## A brief introduction...
 
 Welcome to **Someone's Treasure** project Wiki! Here, I will be mainly adding all the documentation for this project through **Use Cases**.
 
 However, there are other things I would like to share with you all, such as my vision and expectations for this project. So let's continue...
 
-## What Is Someone’s Treasure?
+## What is Someone's Treasure?
 
 It is a 2D orthogonal game, mainly inspired by The Legend of Zelda and Titan Souls. You will be controlling a mouse walking through the dungeons to collect resources, craft stuff and eat... garbage? Heh! Heh! Tasty! 🧀🐀
 
-## What Technologies Are Being Used?
+## What technologies are being used?
 
 I'm using Aseprite to create sprites, Tiled to create maps, and Python 3 to create everything else, in addition to some libraries:
 
@@ -18,7 +18,7 @@ I'm using Aseprite to create sprites, Tiled to create maps, and Python 3 to crea
 
 - Numpy is also being used for some minor functionality like multiplying a tuple by a value.
 
-## What Are the Project Requirements?
+## What are the project requirements?
 
 As the project evolves, many things will change. But for now, I'm intending to implement:
 
