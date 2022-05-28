@@ -26,7 +26,7 @@ As the project evolves, many things will change. But for now, I'm intending to i
 - Allow the player to shoot enemies with a weapon that consumes ammo;
 - Limit player resources, like ammo and food;
 - Some easy, but fun puzzles;
-- A crafting system within the inventory;
+- A collecting system;
 - At least 3 basic enemies;
 - At least 2 levels;
 - A boss.
