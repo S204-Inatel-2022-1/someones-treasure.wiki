@@ -5,6 +5,7 @@
 - [Game Over](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki/Game-Over)
 - [Monsters](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki/Monsters)
 - [Pause](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki/Pause)
+- [Player Attack](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki/Player-Attack)
 - [Player Movement](https://github.com/S204-Inatel-2022-1/someones-treasure/wiki/Player-Movement)
 
 ### COMING SOON
