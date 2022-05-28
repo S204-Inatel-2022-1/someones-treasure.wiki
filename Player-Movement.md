@@ -16,7 +16,7 @@ The player character is moved to the desired position.
 
 ## Complete Flow
 
-1. The player presses one or more keys: `W` (`UP`), `A` (`LEFT`), `S` (`DOWN`) and/or `D` (`UP`).
+1. The player presses one or more keys: `W`, `A`, `S` and/or `D`.
 
 2. The system checks if there are collisions with obstacles, objects or enemies.
 
