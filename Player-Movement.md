@@ -22,12 +22,12 @@ The player character is moved to the desired position.
 
    1. In the event of a collision with a wall, obstacle, or object, the player character is not moved and a collision sound is played. Use case closed.
 
-   2. In case of collision with an enemy, the player character takes an amount of damage.
+   2. In case of collision with an enemy attack, the player character takes an amount of damage.
 
       1. If the damage taken is greater than the amount of health remaining, the player character dies. Use case closed.
 
       2. If the damage taken is less than the amount of health remaining, the player character becomes unable to take damage again for a short time. Use case closed.
 
-   3. In case of collision with a hole, the player character dies instantly. Use case closed.
+   3. In case of collision with a hole, the player character cannot go through it. Use case closed.
 
 3. If there are no collisions, the player character is moved to the desired position. Use case closed.
