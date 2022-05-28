@@ -18,6 +18,8 @@ I'm using Aseprite to create sprites, Tiled to create maps, and Python 3 to crea
 
 - Numpy is also being used for some minor functionality like multiplying a tuple by a value.
 
+- I used Pillow just to crop an image because I'm too lazy to do it myself. It's not necessary, though.
+
 ## What are the project requirements?
 
 As the project evolves, many things will change. But for now, I'm intending to implement:
